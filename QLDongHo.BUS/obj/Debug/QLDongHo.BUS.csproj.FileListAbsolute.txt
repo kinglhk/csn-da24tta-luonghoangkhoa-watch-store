@@ -1,0 +1,11 @@
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\bin\Debug\QLDongHo.BUS.dll
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\bin\Debug\QLDongHo.BUS.pdb
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\bin\Debug\QLDongHo.DAL.dll
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\bin\Debug\QLDongHo.DTO.dll
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\bin\Debug\QLDongHo.DTO.pdb
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\bin\Debug\QLDongHo.DAL.pdb
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\obj\Debug\QLDongHo.BUS.csproj.AssemblyReference.cache
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\obj\Debug\QLDongHo.BUS.csproj.CoreCompileInputs.cache
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\obj\Debug\QLDongHo.D07B8DC0.Up2Date
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\obj\Debug\QLDongHo.BUS.dll
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.BUS\obj\Debug\QLDongHo.BUS.pdb

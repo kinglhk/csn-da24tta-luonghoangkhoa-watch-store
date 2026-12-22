@@ -1,0 +1,6 @@
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.DTO\bin\Debug\QLDongHo.DTO.dll
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.DTO\bin\Debug\QLDongHo.DTO.pdb
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.DTO\obj\Debug\QLDongHo.DTO.csproj.AssemblyReference.cache
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.DTO\obj\Debug\QLDongHo.DTO.csproj.CoreCompileInputs.cache
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.DTO\obj\Debug\QLDongHo.DTO.dll
+C:\Users\luong\.gemini\antigravity\scratch\QLDongHo\QLDongHo.DTO\obj\Debug\QLDongHo.DTO.pdb
