@@ -463,18 +463,24 @@ INSERT INTO NHACUNGCAP (MaNCC, TenNCC, DiaChiNCC, SdtNCC, EmailNCC, MaSoThue) VA
 ('NCC03', N'Đại lý Chính Hãng Miền Tây',  N'Ninh Kiều, Cần Thơ',       '0292111222', 'info@mientay.example.com',     '1800123456');
 
 INSERT INTO NHANHIEU (MaNhanHieu, TenNhanHieu, XuatXu, MoTaNhanHieu) VALUES
-('NH01', N'Tissot', N'Thụy Sĩ',  N'Đồng hồ Thụy Sĩ tầm trung đến cao cấp, máy cơ Powermatic 80'),
-('NH02', N'Seiko',  N'Nhật Bản', N'Thương hiệu đồng hồ cơ và quartz nổi tiếng của Nhật Bản'),
-('NH03', N'Orient', N'Nhật Bản', N'Đồng hồ cơ thanh lịch, thiết kế cổ điển dễ tiếp cận'),
-('NH04', N'Casio',  N'Nhật Bản', N'Đồng hồ điện tử, thể thao G-Shock siêu bền, chịu va đập');
+('NH01', N'Tissot',    N'Thụy Sĩ',  N'Đồng hồ Thụy Sĩ tầm trung đến cao cấp, máy cơ Powermatic 80'),
+('NH02', N'Seiko',     N'Nhật Bản', N'Thương hiệu đồng hồ cơ và quartz nổi tiếng của Nhật Bản'),
+('NH03', N'Orient',    N'Nhật Bản', N'Đồng hồ cơ thanh lịch, thiết kế cổ điển dễ tiếp cận'),
+('NH04', N'Casio',     N'Nhật Bản', N'Đồng hồ điện tử, thể thao G-Shock siêu bền, chịu va đập'),
+('NH05', N'OMEGA',     N'Thụy Sĩ',  N'Thương hiệu đồng hồ xa xỉ Thụy Sĩ nổi tiếng với bộ máy Co-Axial Master Chronometer'),
+('NH06', N'TAG Heuer', N'Thụy Sĩ',  N'Đồng hồ thể thao và bấm giờ Chronograph cao cấp lấy cảm hứng từ đường đua'),
+('NH07', N'Longines',  N'Thụy Sĩ',  N'Thương hiệu đồng hồ Thụy Sĩ lâu đời mang phong cách cổ điển và thanh lịch');
 
 INSERT INTO DONGHO (MaDongHo, TenDongHo, GiaBan, SoLuongTon, MoTaDongHo, DuongKinhMat, ChatLieuDay, DoChiuNuoc, HinhAnh, ThoiHanBaoHanh, MaNhanHieu, MaNCC) VALUES
-('DH001', N'Tissot PRX Powermatic 80',  17500000, 12, N'Thiết kế dây tích hợp cổ điển thập niên 70, trữ cót 80 giờ', 40.0, N'Thép không gỉ', N'100m', NULL, 24, 'NH01', 'NCC01'),
-('DH002', N'Orient Bambino Gen 4',        6200000, 18, N'Mặt kính cong quyến rũ, phong cách dress watch thanh lịch',   40.5, N'Da bê',         N'30m',  NULL, 12, 'NH03', 'NCC02'),
-('DH003', N'Seiko 5 Sports SRPD55',       7800000, 15, N'Đồng hồ cơ tự động thể thao, bezel xoay một chiều',            42.5, N'Thép không gỉ', N'100m', NULL, 12, 'NH02', 'NCC02'),
-('DH004', N'Casio G-Shock GA-2100',       3200000, 25, N'Cấu trúc lõi Carbon Core Guard siêu nhẹ chống sốc',             45.4, N'Nhựa resin',    N'200m', NULL, 12, 'NH04', 'NCC03'),
-('DH005', N'Tissot Gentleman Open Heart',21500000,  8, N'Lộ cơ tinh xảo góc 12 giờ, kính sapphire chống trầy',         40.0, N'Thép không gỉ', N'100m', NULL, 24, 'NH01', 'NCC01'),
-('DH006', N'Seiko Presage Cocktail Time',13900000, 10, N'Mặt số chải tia sunburst lấy cảm hứng từ cocktail Nhật',      40.5, N'Da',            N'50m',  NULL, 12, 'NH02', 'NCC02');
+('DH001', N'Tissot PRX Powermatic 80',          17500000, 12, N'Thiết kế dây tích hợp cổ điển thập niên 70, trữ cót 80 giờ',                       40.0, N'Thép không gỉ', N'100m', N'Resources\Watches\dh001.png', 24, 'NH01', 'NCC01'),
+('DH002', N'Orient Bambino Gen 4',               6200000, 18, N'Mặt kính cong quyến rũ, phong cách dress watch thanh lịch',                        40.5, N'Da bê',         N'30m',  N'Resources\Watches\dh002.png', 12, 'NH03', 'NCC02'),
+('DH003', N'Seiko 5 Sports SRPD55',              7800000, 15, N'Đồng hồ cơ tự động thể thao, bezel xoay một chiều',                                42.5, N'Thép không gỉ', N'100m', N'Resources\Watches\dh003.png', 12, 'NH02', 'NCC02'),
+('DH004', N'Casio G-Shock GA-2100',              3200000, 25, N'Cấu trúc lõi Carbon Core Guard siêu nhẹ chống sốc',                                45.4, N'Nhựa resin',    N'200m', N'Resources\Watches\dh004.png', 12, 'NH04', 'NCC03'),
+('DH005', N'Tissot Gentleman Open Heart',       21500000,  8, N'Lộ cơ tinh xảo góc 12 giờ, kính sapphire chống trầy',                              40.0, N'Thép không gỉ', N'100m', N'Resources\Watches\dh005.png', 24, 'NH01', 'NCC01'),
+('DH006', N'Seiko Presage Cocktail Time',       13900000, 10, N'Mặt số chải tia sunburst lấy cảm hứng từ cocktail Nhật',                           40.5, N'Da',            N'50m',  N'Resources\Watches\dh006.png', 12, 'NH02', 'NCC02'),
+('DH007', N'OMEGA Seamaster Diver 300M',       158000000,  4, N'Đồng hồ lặn cao cấp Co-Axial Master Chronometer, mặt sóng ceramic, van thoát heli',42.0, N'Thép không gỉ', N'300m', N'Resources\Watches\dh007.png', 60, 'NH05', 'NCC01'),
+('DH008', N'TAG Heuer Carrera Chronograph',    145000000,  5, N'Đồng hồ bấm giờ thể thao cao cấp bộ máy cơ Heuer 02, lấy cảm hứng đường đua',      42.0, N'Thép không gỉ', N'100m', N'Resources\Watches\dh008.png', 24, 'NH06', 'NCC01'),
+('DH009', N'Longines Master Collection Moonphase',68500000,6, N'Đồng hồ cổ điển Thụy Sĩ, lịch tuần trăng góc 6 giờ, kim xanh nung đặc trưng',     40.0, N'Da cá sấu',     N'30m',  N'Resources\Watches\dh009.png', 60, 'NH07', 'NCC01');
 
 INSERT INTO KHACHHANG (MaKhachHang, TenKhachHang, SdtKhachHang, EmailKhachHang, NgaySinhKH, GioiTinhKH) VALUES
 ('KH01', N'Lê Minh Tuấn',   '0901234567', 'tuan.le@example.com',  '1999-05-20', N'Nam'),
@@ -564,7 +570,7 @@ GO
    8. KIỂM TRA NHANH SAU KHI CHẠY SCRIPT
    ===================================================================== */
 SELECT MaDongHo, TenDongHo, SoLuongTon FROM DONGHO ORDER BY MaDongHo;
-EXEC sp_ThongKeDoanhThuTheoQuy @    Nam = 2026;
+EXEC sp_ThongKeDoanhThuTheoQuy @Nam = 2026;
 EXEC sp_ThongKeSanPhamBanChay @Nam = 2026, @Quy = NULL, @TopN = 5;
 EXEC sp_BaoCaoKeToan @Nam = 2026, @Quy = NULL;
 GO
