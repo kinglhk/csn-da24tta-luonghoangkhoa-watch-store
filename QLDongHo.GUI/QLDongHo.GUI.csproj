@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildExtensionsPath)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D4444444-4444-4444-8444-444444444444}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>QLDongHo.GUI</RootNamespace>
+    <AssemblyName>QLDongHo.GUI</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\QLDongHo.DTO\QLDongHo.DTO.csproj">
+      <Project>{A1111111-1111-4111-8111-111111111111}</Project>
+      <Name>QLDongHo.DTO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\QLDongHo.BUS\QLDongHo.BUS.csproj">
+      <Project>{C3333333-3333-4333-8333-333333333333}</Project>
+      <Name>QLDongHo.BUS</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="UIHelper.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Forms\HeThong\FormDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HeThong\FormDangNhap.Designer.cs">
+      <DependentUpon>FormDangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HeThong\FormDoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HeThong\FormDoiMatKhau.Designer.cs">
+      <DependentUpon>FormDoiMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HeThong\FormCauHinhCSDL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HeThong\FormCauHinhCSDL.Designer.cs">
+      <DependentUpon>FormCauHinhCSDL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HeThong\FormNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HeThong\FormNhanVien.Designer.cs">
+      <DependentUpon>FormNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HeThong\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HeThong\FormMain.Designer.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SanPham\FormDongHo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SanPham\FormDongHo.Designer.cs">
+      <DependentUpon>FormDongHo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SanPham\FormNhanHieu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SanPham\FormNhanHieu.Designer.cs">
+      <DependentUpon>FormNhanHieu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SanPham\FormNhaCungCap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SanPham\FormNhaCungCap.Designer.cs">
+      <DependentUpon>FormNhaCungCap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KhachHang\FormKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KhachHang\FormKhachHang.Designer.cs">
+      <DependentUpon>FormKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KhachHang\FormDiaChiGiaoHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KhachHang\FormDiaChiGiaoHang.Designer.cs">
+      <DependentUpon>FormDiaChiGiaoHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KhachHang\FormSoBaoHanh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KhachHang\FormSoBaoHanh.Designer.cs">
+      <DependentUpon>FormSoBaoHanh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KhachHang\FormNhatKyCSKH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KhachHang\FormNhatKyCSKH.Designer.cs">
+      <DependentUpon>FormNhatKyCSKH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GiaoDich\FormDonDatHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GiaoDich\FormDonDatHang.Designer.cs">
+      <DependentUpon>FormDonDatHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GiaoDich\FormHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GiaoDich\FormHoaDon.Designer.cs">
+      <DependentUpon>FormHoaDon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GiaoDich\FormGiaoHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GiaoDich\FormGiaoHang.Designer.cs">
+      <DependentUpon>FormGiaoHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GiaoDich\FormXuLyBaoHanh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GiaoDich\FormXuLyBaoHanh.Designer.cs">
+      <DependentUpon>FormXuLyBaoHanh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BaoCao\FormThongKeDoanhThu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BaoCao\FormThongKeDoanhThu.Designer.cs">
+      <DependentUpon>FormThongKeDoanhThu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BaoCao\FormThongKeSanPham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BaoCao\FormThongKeSanPham.Designer.cs">
+      <DependentUpon>FormThongKeSanPham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BaoCao\FormBaoCaoKeToan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BaoCao\FormBaoCaoKeToan.Designer.cs">
+      <DependentUpon>FormBaoCaoKeToan.cs</DependentUpon>
+    </Compile>
+    <None Include="App.config" />
+    <Content Include="Resources\*.*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
