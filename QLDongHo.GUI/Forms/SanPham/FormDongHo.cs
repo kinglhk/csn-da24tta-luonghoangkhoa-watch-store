@@ -98,18 +98,45 @@ namespace QLDongHo.GUI.Forms.SanPham
             }
         }
 
+        private static string ResolveImagePath(string path)
+        {
+            if (string.IsNullOrWhiteSpace(path)) return null;
+            if (File.Exists(path)) return path;
+
+            string[] roots = new[]
+            {
+                Path.GetDirectoryName(typeof(FormDongHo).Assembly.Location),
+                AppDomain.CurrentDomain.BaseDirectory
+            };
+            foreach (string root in roots)
+            {
+                if (string.IsNullOrWhiteSpace(root)) continue;
+                string p1 = Path.Combine(root, path);
+                if (File.Exists(p1)) return p1;
+
+                string p2 = Path.GetFullPath(Path.Combine(root, @"..\..\", path));
+                if (File.Exists(p2)) return p2;
+            }
+            return null;
+        }
+
         private void LoadPreviewImage(string path)
         {
             try
             {
-                if (!string.IsNullOrWhiteSpace(path) && File.Exists(path))
+                picAnh.SizeMode = PictureBoxSizeMode.Zoom;
+                var old = picAnh.Image;
+                picAnh.Image = null;
+                if (old != null) old.Dispose();
+
+                string resolved = ResolveImagePath(path);
+                if (resolved != null)
                 {
-                    using (var fs = new FileStream(path, FileMode.Open, FileAccess.Read))
-                        picAnh.Image = Image.FromStream(fs);
-                }
-                else
-                {
-                    picAnh.Image = null;
+                    using (var fs = new FileStream(resolved, FileMode.Open, FileAccess.Read))
+                    using (var temp = Image.FromStream(fs))
+                    {
+                        picAnh.Image = new Bitmap(temp);
+                    }
                 }
             }
             catch { picAnh.Image = null; }
